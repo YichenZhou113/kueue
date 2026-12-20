@@ -1,0 +1,54 @@
+clusterQueueClasses:
+  cq:
+    cpuAverageUsage: 180233
+    cpuUsed: 22889301000
+    firstEventTime: "2026-12-19T15:24:22.356324481-08:00"
+    lastEventTime: "2026-12-19T15:26:29.354850762-08:00"
+    nominalQuota: 600000
+droppedWorkloadEvents: 0
+workloadClasses:
+  large-balanced-rack:
+    averageTimeToAdmissionMs: 30143
+    averageTimeToFinishMs: 31171
+    count: 480
+    totalEvictions: 0
+  large-preferred-rack:
+    averageTimeToAdmissionMs: 32509
+    averageTimeToFinishMs: 33511
+    count: 510
+    totalEvictions: 2
+  large-required-rack:
+    averageTimeToAdmissionMs: 32601
+    averageTimeToFinishMs: 33607
+    count: 510
+    totalEvictions: 1
+  medium-balanced-rack:
+    averageTimeToAdmissionMs: 82594
+    averageTimeToFinishMs: 83081
+    count: 990
+    totalEvictions: 103
+  medium-preferred-rack:
+    averageTimeToAdmissionMs: 82005
+    averageTimeToFinishMs: 82487
+    count: 990
+    totalEvictions: 109
+  medium-required-rack:
+    averageTimeToAdmissionMs: 82571
+    averageTimeToFinishMs: 83060
+    count: 1020
+    totalEvictions: 129
+  small-balanced-rack:
+    averageTimeToAdmissionMs: 88666
+    averageTimeToFinishMs: 88899
+    count: 3300
+    totalEvictions: 205
+  small-preferred-rack:
+    averageTimeToAdmissionMs: 92019
+    averageTimeToFinishMs: 92252
+    count: 3600
+    totalEvictions: 176
+  small-required-rack:
+    averageTimeToAdmissionMs: 91834
+    averageTimeToFinishMs: 92068
+    count: 3600
+    totalEvictions: 182

@@ -1,0 +1,2 @@
+before single=0.848 par16=1.616 load=2.38 0.55 0.18
+after single=0.891 par16=1.631 load=8.98 3.08 1.13
