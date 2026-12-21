@@ -1,0 +1,2 @@
+before single=0.886 par16=1.668
+after single=0.860 par16=1.606

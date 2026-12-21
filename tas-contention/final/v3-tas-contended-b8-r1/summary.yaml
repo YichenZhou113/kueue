@@ -1,0 +1,19 @@
+clusterQueueClasses:
+  cq:
+    cpuAverageUsage: 3742187
+    cpuUsed: 594352976000
+    firstEventTime: "2026-12-21T13:55:42.46103692-08:00"
+    lastEventTime: "2026-12-21T13:58:21.286457613-08:00"
+    nominalQuota: 8192000
+droppedWorkloadEvents: 0
+workloadClasses:
+  halfrack-required-rack:
+    averageTimeToAdmissionMs: 87318
+    averageTimeToFinishMs: 93403
+    count: 800
+    totalEvictions: 0
+  host-required-node:
+    averageTimeToAdmissionMs: 41259
+    averageTimeToFinishMs: 44293
+    count: 9600
+    totalEvictions: 0

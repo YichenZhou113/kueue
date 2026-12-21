@@ -1,0 +1,17 @@
+name,cohort,class name,CPU quota (mCPU),CPU used (mCPU * ms),CPU max usage (mCPU),monitor time (ms)
+shallow-1-14-cohort-0,cohort-0,shallow,256000,70878000,40000,2047
+shallow-1-8-cohort-0,cohort-0,shallow,256000,70756000,40000,2036
+shallow-1-9-cohort-0,cohort-0,shallow,256000,73206000,40000,2090
+shallow-1-0-cohort-0,cohort-0,shallow,256000,71596000,40000,2050
+shallow-1-13-cohort-0,cohort-0,shallow,256000,72642000,40000,2085
+shallow-1-5-cohort-0,cohort-0,shallow,256000,72736000,40000,2083
+shallow-1-3-cohort-0,cohort-0,shallow,256000,70278000,40000,2054
+shallow-1-12-cohort-0,cohort-0,shallow,256000,70568000,40000,2043
+shallow-1-6-cohort-0,cohort-0,shallow,256000,73140000,40000,2105
+shallow-1-2-cohort-0,cohort-0,shallow,256000,70806000,40000,2038
+shallow-1-4-cohort-0,cohort-0,shallow,256000,72940000,40000,2079
+shallow-1-10-cohort-0,cohort-0,shallow,256000,72696000,40000,2064
+shallow-1-1-cohort-0,cohort-0,shallow,256000,73156000,40000,2107
+shallow-1-7-cohort-0,cohort-0,shallow,256000,71724000,40000,2074
+shallow-1-11-cohort-0,cohort-0,shallow,256000,72516000,40000,2094
+deep-0-0-cohort-0,cohort-0,deep,256000,350637344000,4096000,96692

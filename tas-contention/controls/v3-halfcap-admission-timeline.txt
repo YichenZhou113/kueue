@@ -1,0 +1,14 @@
+sc-v3-tas-backlog-halfcap-off-r1 deep workloads: 12000 statuses: ['assumed', 'created', 'ev-admitted', 'ev-finished', 'ev-pending', 'saved']
+  assumed->saved                         n= 12000 p10=      3 p50=      4 p90=      6 max=     38 ms
+  saved->admittedEvent                   n= 12000 p10=     -0 p50=      0 p90=      1 max=     47 ms
+  admittedEvent->finishedEvent           n= 12000 p10=    503 p50=    506 p90=    542 max=    698 ms
+  assumed->finishedEvent (quota hold)    n= 12000 p10=    507 p50=    511 p90=    545 max=    716 ms
+  created->assumed                       n= 12000 p10=   4833 p50=  30407 p90=  54332 max=  61353 ms
+  assumed/s: [286, 182, 248, 256, 0, 256, 256, 0, 256, 256, 0, 256, 256, 0, 256, 218, 38, 256, 154, 102, 256, 88, 168, 256, 6, 250, 256, 0, 256, 256, 0, 256, 256, 0, 256, 256, 0, 256, 256, 0, 256, 219, 37, 256, 164, 92, 256, 137, 119, 256, 85, 171, 256, 38, 218, 256, 0, 256, 256, 0, 256, 256, 0, 256, 256, 0, 256, 256, 0, 256, 20]
+sc-v3-tas-backlog-halfcap-b8-r1 deep workloads: 12000 statuses: ['assumed', 'created', 'ev-admitted', 'ev-finished', 'ev-pending', 'saved']
+  assumed->saved                         n= 12000 p10=      4 p50=      4 p90=     20 max=     84 ms
+  saved->admittedEvent                   n= 12000 p10=     -0 p50=      1 p90=     10 max=     56 ms
+  admittedEvent->finishedEvent           n= 12000 p10=    505 p50=    529 p90=    577 max=    710 ms
+  assumed->finishedEvent (quota hold)    n= 12000 p10=    517 p50=    542 p90=    585 max=    731 ms
+  created->assumed                       n= 12000 p10=   5665 p50=  30002 p90=  54144 max=  60623 ms
+  assumed/s: [279, 161, 235, 256, 0, 256, 256, 0, 256, 256, 0, 256, 256, 0, 256, 256, 0, 256, 190, 66, 256, 110, 146, 256, 11, 245, 256, 0, 256, 256, 0, 256, 256, 0, 256, 256, 0, 256, 256, 0, 256, 256, 0, 256, 256, 0, 256, 218, 38, 256, 137, 119, 256, 56, 200, 256, 0, 256, 256, 0, 256, 256, 0, 256, 256, 0, 256, 256, 0, 256, 61]

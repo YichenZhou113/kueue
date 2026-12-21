@@ -1,0 +1,14 @@
+sc-v3-tas-backlog-off-r1 deep workloads: 12000 statuses: ['assumed', 'created', 'ev-admitted', 'ev-finished', 'saved']
+  assumed->saved                         n= 12000 p10=      3 p50=      4 p90=     11 max=     49 ms
+  saved->admittedEvent                   n= 12000 p10=     -0 p50=      1 p90=      6 max=     50 ms
+  admittedEvent->finishedEvent           n= 12000 p10=    504 p50=    510 p90=    545 max=    800 ms
+  assumed->finishedEvent (quota hold)    n= 12000 p10=    508 p50=    520 p90=    552 max=    822 ms
+  created->assumed                       n= 12000 p10=   1831 p50=   5666 p90=   7874 max=   9001 ms
+  assumed/s: [387, 504, 683, 624, 662, 596, 666, 588, 656, 654, 687, 710, 697, 695, 696, 690, 661, 715, 429]
+sc-v3-tas-backlog-b2-r1 deep workloads: 12000 statuses: ['assumed', 'created', 'ev-admitted', 'ev-finished', 'ev-pending', 'saved']
+  assumed->saved                         n= 12000 p10=      3 p50=      4 p90=     11 max=     45 ms
+  saved->admittedEvent                   n= 12000 p10=     -0 p50=      1 p90=      6 max=     47 ms
+  admittedEvent->finishedEvent           n= 12000 p10=    505 p50=    523 p90=    568 max=    748 ms
+  assumed->finishedEvent (quota hold)    n= 12000 p10=    511 p50=    533 p90=    577 max=    769 ms
+  created->assumed                       n= 12000 p10=   2056 p50=   8736 p90=  17993 max=  21339 ms
+  assumed/s: [412, 340, 534, 566, 512, 531, 512, 798, 494, 400, 112, 512, 447, 65, 512, 354, 158, 512, 301, 211, 512, 153, 359, 512, 165, 347, 512, 164, 348, 512, 111, 22]

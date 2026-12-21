@@ -1,0 +1,25 @@
+clusterQueueClasses:
+  deep:
+    cpuAverageUsage: 2905083
+    cpuUsed: 51820872000
+    firstEventTime: "2026-12-21T00:35:48.685348439-08:00"
+    lastEventTime: "2026-12-21T00:36:06.523840376-08:00"
+    nominalQuota: 256000
+  shallow:
+    cpuAverageUsage: 513182
+    cpuUsed: 1141830000
+    firstEventTime: "2026-12-21T00:35:48.684344681-08:00"
+    lastEventTime: "2026-12-21T00:35:50.910247172-08:00"
+    nominalQuota: 3840000
+droppedWorkloadEvents: 0
+workloadClasses:
+  deep-required-rack:
+    averageTimeToAdmissionMs: 4365
+    averageTimeToFinishMs: 4879
+    count: 12000
+    totalEvictions: 0
+  shallow-required-rack:
+    averageTimeToAdmissionMs: 146
+    averageTimeToFinishMs: 1320
+    count: 300
+    totalEvictions: 0
